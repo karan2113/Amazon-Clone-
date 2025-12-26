@@ -1,1 +1,2 @@
-# Amazon-Clone-
+# Amazon-Clone-Project
+This project showcases a visually accurate clone of the Amazon homepage, built using HTML5 and CSS3 with a focus on clean structure and responsive design. The layout includes a fully styled navigation bar, search functionality UI, category panels, promotional banners, product sections, and a detailed footer. CSS Flexbox was used extensively to manage alignment and spacing, while reusable classes improved maintainability and consistency. Font Awesome icons were integrated to enhance user interface elements. This project highlights my ability to translate real-world designs into structured, scalable front-end code and demonstrates strong fundamentals in UI development and layout engineering.
